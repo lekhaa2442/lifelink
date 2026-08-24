@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="LifeLink emergency assistance guidance for bystanders.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon-192.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <title>LifeLink | Every Second Matters</title>
+</head>
+<body>
+  <div class="app-frame">
+    <header class="topbar">
+      <a class="brand" href="#home" data-route="home" aria-label="LifeLink home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+        <span><strong>LifeLink</strong><small>Every Second Matters.</small></span>
+      </a>
+      <button class="status-pill" type="button" data-route="safety" aria-label="View safety rules"><span class="status-dot"></span>Ready to help</button>
+    </header>
+
+    <main id="app-main" tabindex="-1">
+      <section class="view active" id="view-home" data-view="home" aria-labelledby="home-title">
+        <div class="welcome-row">
+          <div><p class="eyebrow">Bystander support</p><h1 id="home-title">Stay calm.<br><em>Take action.</em></h1></div>
+          <div class="pulse-icon" aria-hidden="true"><span></span><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.5C.2 8.4 2.6 5 6.1 5c2 0 3.3 1 4.1 2.2C11 6 12.3 5 14.3 5c3.5 0 5.9 3.4 3.6 7.5C15.8 16.65 12 21 12 21Z"/></svg></div>
+        </div>
+        <article class="emergency-card">
+          <div class="card-glow"></div><div class="emergency-card-content">
+            <div class="card-label"><span class="signal-icon">+</span> EMERGENCY RESPONSE</div>
+            <h2>Help in the<br>critical first minutes.</h2>
+            <p>LifeLink helps you assess an emergency, organize important observations and reach appropriate assistance.</p>
+            <div class="emergency-actions"><button class="button button-primary" type="button" data-route="assessment"><span class="button-icon">↗</span>Start Emergency Assistance</button><a class="button button-call" href="tel:112"><span class="phone-icon">⌕</span><span>Call Emergency Services <strong>112</strong></span></a></div>
+          </div>
+          <div class="wave-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </article>
+        <div class="section-heading"><div><p class="eyebrow">At your fingertips</p><h2>Quick access</h2></div><span class="section-count">05 tools</span></div>
+        <div class="quick-grid">
+          <button class="quick-card assessment-quick" data-route="assessment"><span class="quick-icon">◉</span><strong>Quick<br>Assessment</strong><small>Guide me</small><b>↗</b></button>
+          <button class="quick-card firstaid-quick" data-route="firstaid"><span class="quick-icon">✚</span><strong>First Aid<br>Guidance</strong><small>Learn basics</small><b>↗</b></button>
+          <button class="quick-card nearby-quick" data-route="nearby"><span class="quick-icon">⌖</span><strong>Nearby<br>Help</strong><small>Find resources</small><b>↗</b></button>
+          <button class="quick-card summary-quick" data-route="summary"><span class="quick-icon">▤</span><strong>Emergency<br>Summary</strong><small>Review details</small><b>↗</b></button>
+          <button class="quick-card safety-quick" data-route="safety"><span class="quick-icon">♢</span><strong>Safety<br>Rules</strong><small>Stay protected</small><b>↗</b></button>
+        </div>
+        <p class="disclaimer"><span>i</span> Educational guidance only. It does not diagnose or replace professional medical advice.</p>
+      </section>
+
+      <section class="view" id="view-assessment" data-view="assessment" aria-labelledby="assessment-title">
+        <div class="page-heading"><button class="back-button" data-route="home" aria-label="Back to home">←</button><div><p class="eyebrow">Step-by-step support</p><h1 id="assessment-title">Quick assessment</h1></div><span class="step-label">01 <i>/</i> 05</span></div>
+        <div class="notice"><span class="notice-icon">!</span><p><strong>First, check the scene.</strong><br>Only approach if it is safe for you to do so.</p></div>
+        <form id="assessment-form">
+          <fieldset class="question"><legend>Is the person conscious?</legend><div class="choice-row"><label><input type="radio" name="conscious" value="Yes"><span>Yes</span></label><label><input type="radio" name="conscious" value="No"><span>No</span></label><label><input type="radio" name="conscious" value="Unsure"><span>Unsure</span></label></div></fieldset>
+          <fieldset class="question"><legend>Are they breathing normally?</legend><div class="choice-row"><label><input type="radio" name="breathing" value="Yes"><span>Yes</span></label><label><input type="radio" name="breathing" value="No"><span>No</span></label><label><input type="radio" name="breathing" value="Unsure"><span>Unsure</span></label></div></fieldset>
+          <fieldset class="question"><legend>Is there severe bleeding?</legend><div class="choice-row"><label><input type="radio" name="bleeding" value="Yes"><span>Yes</span></label><label><input type="radio" name="bleeding" value="No"><span>No</span></label><label><input type="radio" name="bleeding" value="Unsure"><span>Unsure</span></label></div></fieldset>
+          <label class="select-field"><span>What happened?</span><select name="event"><option value="Not sure / unknown">Not sure / unknown</option><option value="A fall or injury">A fall or injury</option><option value="A road incident">A road incident</option><option value="A sudden illness">A sudden illness</option><option value="A burn or poisoning">A burn or poisoning</option></select></label>
+          <fieldset class="question"><legend>Is there visible danger nearby?</legend><div class="choice-row"><label><input type="radio" name="danger" value="Yes"><span>Yes</span></label><label><input type="radio" name="danger" value="No"><span>No</span></label><label><input type="radio" name="danger" value="Unsure"><span>Unsure</span></label></div></fieldset>
+          <button class="button button-primary full-button" type="submit">Get recommended action <span>→</span></button>
+        </form>
+      </section>
+
+      <section class="view" id="view-recommendation" data-view="recommendation" aria-labelledby="recommendation-title">
+        <div class="page-heading"><button class="back-button" data-route="assessment" aria-label="Back to assessment">←</button><div><p class="eyebrow">Your next best step</p><h1 id="recommendation-title">Recommended action</h1></div><span class="priority-chip" id="recommendation-priority">Review</span></div>
+        <article class="recommendation-panel">
+          <div class="recommendation-kicker"><span class="status-dot"></span> LIFE LINK GUIDANCE</div>
+          <h2 id="recommendation-action">Stay with them and monitor</h2>
+          <p id="recommendation-copy">Call for appropriate help, keep the person comfortable, and continue to observe for changes.</p>
+        </article>
+        <div class="recommendation-details">
+          <section class="action-section"><div class="action-section-heading"><span class="section-icon">→</span><h3>What to do next</h3></div><ul id="recommendation-next" class="action-list"></ul></section>
+          <section class="action-section"><div class="action-section-heading"><span class="section-icon avoid-icon">×</span><h3>Things to avoid</h3></div><ul id="recommendation-avoid" class="action-list"></ul></section>
+          <section class="action-section"><div class="action-section-heading"><span class="section-icon monitor-icon">◌</span><h3>Monitor while waiting</h3></div><ul id="recommendation-monitor" class="action-list"></ul></section>
+        </div>
+        <a class="button button-primary full-button recommendation-call" href="tel:112"><span class="phone-icon">⌕</span>Call 112</a>
+        <button class="button button-secondary full-button" type="button" data-route="nearby">Nearby Help <span>⌖</span></button>
+        <button class="button button-secondary full-button" type="button" data-route="assessment">Back to Assessment <span>←</span></button>
+        <button class="button button-secondary full-button" type="button" data-route="summary">View Emergency Summary <span>→</span></button>
+        <p class="disclaimer recommendation-disclaimer"><span>i</span> Educational guidance only. This does not diagnose or replace professional medical advice.</p>
+      </section>
+
+      <section class="view" id="view-firstaid" data-view="firstaid" aria-labelledby="firstaid-title">
+        <div class="page-heading"><button class="back-button" data-route="home" aria-label="Back to home">←</button><div><p class="eyebrow">Practical basics</p><h1 id="firstaid-title">First aid guidance</h1></div></div>
+        <div class="notice warning"><span class="notice-icon">!</span><p><strong>Call 112 for urgent or life-threatening situations.</strong><br>These are educational steps while help is on the way.</p></div>
+        <div class="guide-list">
+          <details open><summary><span class="guide-number">01</span><span><strong>Unresponsive person</strong><small>Check response and breathing</small></span><b>+</b></summary><div class="guide-body">Speak loudly and gently tap their shoulders. If they do not respond and are not breathing normally, call <a href="tel:112">112</a> and follow the dispatcher’s instructions.</div></details>
+          <details><summary><span class="guide-number">02</span><span><strong>Severe bleeding</strong><small>Apply firm, direct pressure</small></span><b>+</b></summary><div class="guide-body">Use gloves or a clean cloth if available. Press firmly on the wound and keep pressure in place. Do not remove a soaked dressing; add another on top.</div></details>
+          <details><summary><span class="guide-number">03</span><span><strong>Burns</strong><small>Cool the area gently</small></span><b>+</b></summary><div class="guide-body">Cool the burn under cool running water for 20 minutes when possible. Do not use ice, creams or butter, and do not remove clothing stuck to skin.</div></details>
+          <details><summary><span class="guide-number">04</span><span><strong>Suspected fracture</strong><small>Keep still and supported</small></span><b>+</b></summary><div class="guide-body">Keep the person still and support the injured area in the position found. Do not straighten the limb or push bones back into place.</div></details>
+        </div>
+      </section>
+
+      <section class="view" id="view-nearby" data-view="nearby" aria-labelledby="nearby-title">
+        <div class="page-heading"><button class="back-button" data-route="home" aria-label="Back to home">←</button><div><p class="eyebrow">Reach the right people</p><h1 id="nearby-title">Nearby help</h1></div></div>
+        <section class="nearby-hospitals"><div class="section-heading compact"><div><p class="eyebrow">Location-aware search</p><h2>Hospitals</h2></div><span class="location-state" id="location-state">Not checked</span></div><div class="location-card"><span class="location-card-icon">⌖</span><div><strong id="location-title">Find hospitals near you</strong><p id="location-message">Choose Use my location to request permission and open a nearby hospital search in your map app.</p></div></div><div class="nearby-actions"><button class="button button-primary" id="locate-button" type="button">Use my location <span>⌖</span></button><a class="button button-secondary" id="hospital-search" href="https://www.google.com/maps/search/?api=1&query=hospitals+near+me" target="_blank" rel="noopener">Search on map <span>↗</span></a><a class="button button-secondary" id="hospital-directions" href="https://www.google.com/maps/search/?api=1&query=hospitals+near+me" target="_blank" rel="noopener" hidden>Get Directions <span>↗</span></a></div><div id="hospital-results" class="hospital-results" hidden></div></section>
+        <section class="help-sections"><div class="section-heading compact"><div><p class="eyebrow">Emergency contacts</p><h2>Get help quickly</h2></div></div><div class="service-list"><article class="service-card"><span class="service-icon ambulance-icon">🚑</span><div><strong>Ambulance</strong><small>Medical emergency response</small></div><a href="tel:112" aria-label="Call 112 for ambulance">Call 112 <span>↗</span></a></article><article class="service-card"><span class="service-icon police-icon">👮</span><div><strong>Police</strong><small>Safety and immediate danger</small></div><a href="tel:112" aria-label="Call 112 for police">Call 112 <span>↗</span></a></article><article class="service-card"><span class="service-icon fire-icon">🔥</span><div><strong>Fire &amp; Rescue</strong><small>Fire and rescue response</small></div><a href="tel:112" aria-label="Call 112 for fire and rescue">Call 112 <span>↗</span></a></article></div></section>
+        <p class="location-note"><span>i</span> Hospital names, addresses, availability and phone numbers appear only when provided by a connected map or place service. LifeLink does not continuously track your location.</p>
+      </section>
+
+      <section class="view" id="view-summary" data-view="summary" aria-labelledby="summary-title">
+        <div class="page-heading"><button class="back-button" data-route="home" aria-label="Back to home">←</button><div><p class="eyebrow">Keep everyone informed</p><h1 id="summary-title">Emergency Report</h1></div></div>
+        <div class="summary-sheet report-sheet"><div class="summary-top"><span class="summary-badge">LIFELINK REPORT</span><span id="summary-time">Not started</span></div><div class="summary-status"><span class="status-dot"></span><div><strong id="summary-condition">No assessment recorded</strong><small>Priority and observed condition</small></div></div><dl class="report-fields"><div><dt>Incident type</dt><dd id="report-incident">Complete the Quick Assessment.</dd></div><div><dt>Consciousness</dt><dd id="report-conscious">Not recorded</dd></div><div><dt>Breathing</dt><dd id="report-breathing">Not recorded</dd></div><div><dt>Severe bleeding</dt><dd id="report-bleeding">Not recorded</dd></div><div><dt>Nearby danger</dt><dd id="report-danger">Not recorded</dd></div><div><dt>Approximate location</dt><dd id="report-location">Not shared</dd></div><div><dt>Key recommended actions</dt><dd id="summary-action">Your actions will appear here.</dd></div></dl></div>
+        <div class="contact-strip"><span>✆</span><div><strong>Call Emergency Services</strong><small>Use the emergency number appropriate to your location.</small></div><a href="tel:112" aria-label="Call emergency services at 112">Call 112</a></div>
+        <div class="report-actions"><button class="button button-secondary" type="button" data-route="nearby"><span>⌖</span>Nearby Help</button><button class="button button-secondary" id="share-button" type="button"><span>↗</span>Share Emergency Report</button><button class="button button-secondary" id="copy-report" type="button"><span>▣</span>Copy Report</button><button class="button button-secondary" id="share-location" type="button"><span>⌖</span>Share Location</button></div><p class="share-status" id="share-status" aria-live="polite"></p><p class="report-note"><span>i</span> LifeLink prepares information for you to share. It does not send reports directly to hospitals or ambulance services unless a supported integration is connected.</p><div class="report-footer-actions"><button class="button button-secondary full-button" type="button" data-route="assessment">Back to Assessment <span>←</span></button><button class="button button-secondary full-button" type="button" data-route="nearby">Nearby Help <span>⌖</span></button></div>
+      </section>
+
+      <section class="view" id="view-safety" data-view="safety" aria-labelledby="safety-title">
+        <div class="page-heading"><button class="back-button" data-route="home" aria-label="Back to home">←</button><div><p class="eyebrow">Protect yourself first</p><h1 id="safety-title">Golden Rules<br>for Bystanders</h1></div></div><ol class="rules-list"><li><span>01</span><div><strong>Check the scene</strong><p>Make sure it is safe before approaching. Look for traffic, fire, electricity or other hazards.</p></div></li><li><span>02</span><div><strong>Contact help early</strong><p>Call emergency services when appropriate. Put your phone on speaker so you can keep helping.</p></div></li><li><span>03</span><div><strong>Do no further harm</strong><p>Avoid moving an injured person unless there is immediate danger.</p></div></li><li><span>04</span><div><strong>Follow the experts</strong><p>Listen carefully and follow instructions from emergency professionals and dispatchers.</p></div></li><li><span>05</span><div><strong>Know your limits</strong><p>Do not attempt procedures you are not trained to perform. Your safety matters too.</p></div></li></ol>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation"><button data-route="home" class="nav-item active"><span>⌂</span>Home</button><button data-route="accident" class="nav-item"><span>＋</span>Accident</button><button data-route="assessment" class="nav-item"><span>◉</span>Assess</button><button data-route="summary" class="nav-item"><span>▤</span>Summary</button><button data-route="firstaid" class="nav-item"><span>✚</span>First Aid</button></nav>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./script.js"></script>
+</body>
+</html>
